@@ -8,7 +8,7 @@
     "commit": "37540b5d94ac1c86e2599ef55d7f3a15e3237ce8"
   },
   "mtld3d": {
-    "version": "v0.7.0"
+    "version": "v0.15.5"
   },
   "overlays": {
     "winerosetta": [],
@@ -16,22 +16,22 @@
       {
         "source": "mtld3d.conf",
         "destination": "lib/mtld3d.conf",
-        "sha256": "7d6292a82cecd8ee190f53aac444157f98822aa264d08329ba3344b57cf16917"
+        "sha256": "89c038b82b1663fd1268905d2378c451594f00b6f2e67d354954911ef4174035"
       },
       {
         "source": "wine/i386-windows/d3d9.dll",
         "destination": "lib/wine/i386-windows/d3d9.dll",
-        "sha256": "daeb5f40f07ccf901a07947b44f5caac6206adeb8022058c7b90257e6d6bf4fd"
+        "sha256": "1f19719bc6151687a203b681c65788a842e26e8b451fbf78dc72d8c52dd07bda"
       },
       {
         "source": "wine/i386-windows/mtld3d.dll",
         "destination": "lib/wine/i386-windows/mtld3d.dll",
-        "sha256": "19ae5c0a90dba32c8faf1543c80e521737677b3401499282a090e26af27d24cd"
+        "sha256": "eb92c54cb429f1598fd3586a281f6497b8003964f1425afc6f573ca7331aeaa1"
       },
       {
         "source": "wine/x86_64-unix/mtld3d.so",
         "destination": "lib/wine/x86_64-unix/mtld3d.so",
-        "sha256": "6f7ec6e4d000c25000ac114c80d90dae86a75aeef3057c0d43590ee6c51de982"
+        "sha256": "40d767c4b530343bbdd3ae20c191d5a2c5576d6324d7b50980ff8393bc5a81d3"
       }
     ],
     "external": [
